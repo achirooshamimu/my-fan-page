@@ -1,0 +1,56 @@
+.card {
+  background: black;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  display: grid;
+  grid-template-columns: repeat(1fr, 3);
+  grid-template-rows: repeat(1fr, 3);
+  height: 800px;
+  width: 260px;
+  margin-left: 100;
+  
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  
+}
+
+.stars { color: #f5a623; }
+
+.card h3 {
+  color: #ffffff;
+  font-size: 50px;
+  
+}
+
+.card p {
+  color: #a1a1aa;
+}
+.LikeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-top: 10px;
+   filter: grayscale(100%); 
+  opacity: 0.6;
+  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+}
+.LikeButton:hover {
+  transform: scale(1.2);
+  opacity: 1;
+}
+.LikeButton.liked {
+  filter: grayscale(0%); 
+  opacity: 1;
+  animation: pop 0.3s
+}
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+ 
